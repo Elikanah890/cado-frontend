@@ -31,12 +31,10 @@ const DEFAULT_HERO: HeroSetting = {
   stat2Value: '10+',
   stat2Label: 'Projects Delivered',
   heroImages: [
-    '/hero/hero1.jpeg',
-    '/hero/hero2.jpeg',
-    '/hero/hero3.jpeg',
-    '/hero/hero4.jpeg',
-    '/hero/hero5.jpeg',
-    '/hero/hero6.jpeg',
+    '/uploads/hero/55fcda9c-dfcc-4693-af19-51604d075417.jpg',
+    '/uploads/hero/192297c0-bce7-41ea-9235-7c519f936424.jpg',
+    '/uploads/hero/75119a7a-974a-4a07-8a5f-be99df7798ca.jpg',
+    '/uploads/hero/993cde07-d44d-41ee-a0cb-3d2ff8c4a835.jpg',
   ],
 };
 
