@@ -5,10 +5,12 @@ export function middleware(request: NextRequest) {
   const host = request.headers.get('host') || '';
 
   if (host.startsWith('www.')) {
-    const url = request.nextUrl.clone();
-    url.host = host.replace(/^www\./, '');
-    url.protocol = 'https:';
-    return NextResponse.redirect(url, 301);
+    const targetHost = host.replace(/^www\./, '');
+    const target = new URL(
+      `${request.nextUrl.pathname}${request.nextUrl.search}`,
+      `https://${targetHost}`
+    );
+    return NextResponse.redirect(target, 301);
   }
 
   return NextResponse.next();
